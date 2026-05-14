@@ -219,7 +219,7 @@ LANDING
 }
 
 header {
-    height: calc(100vh - 80px);
+    min-height: calc(100vh - 80px);
 }
 
 .header__container {
@@ -454,4 +454,21 @@ footer {
     .highlight:not(:last-child) {
         margin-bottom: 24px;
     }
+}
+
+.row {
+    width:100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.row__column {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    padding: 56px 0;
 }
